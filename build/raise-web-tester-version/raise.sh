@@ -27,9 +27,10 @@ echo "raise snapshot version to ${snapshotVersion}"
 sourceBranch=$3
 echo "source branch to checkout repos ${sourceBranch}"
 
-newBranch=raise-web-tester-version-${releaseVersion}
+uuid=$(date +%s%N)
+newBranch=raise-web-tester-version-${releaseVersion}-${snapshotVersion}-${uuid}
 
-commitMessage="Raising web-tester version to ${releaseVersion}"
+commitMessage="Raise web-tester versions: release ${releaseVersion}, snapshot ${snapshotVersion}"
 
 # switch to directory of this script
 cd "$(dirname "$0")"

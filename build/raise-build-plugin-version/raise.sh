@@ -35,9 +35,9 @@ sourceBranch=$3
 echo "source branch to checkout repos ${sourceBranch}"
 
 uuid=$(date +%s%N)
-newBranch=raise-project-build-plugin-version-${uuid}
+newBranch=raise-project-build-plugin-version-${releaseVersion}-${snapshotVersion}-${uuid}
 
-commitMessage="Raising project-build-plugin version to ${releaseVersion} / ${snapshotVersion}"
+commitMessage="Raise project-build-plugin versions: release ${releaseVersion}, snapshot ${snapshotVersion}"
 
 # switch to directory of this script
 cd "$(dirname "$0")"
