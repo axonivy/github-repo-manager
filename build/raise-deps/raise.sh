@@ -28,7 +28,7 @@ sourceBranch=$2
 echo "source branch to checkout repos $2"
 
 uuid=$(date +%s%N)
-newBranch=raise-version-${newVersion}-${uuid}
+newBranch=raise-dependencies-version-${newVersion}-${uuid}
 
 commitMessage="Raise dependencies version to ${newVersion}"
 

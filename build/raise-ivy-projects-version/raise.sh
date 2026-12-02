@@ -28,7 +28,7 @@ sourceBranch=$2
 echo "source branch to checkout repos $2"
 
 uuid=$(date +%s%N)
-newBranch="raise-ivy-project-version-${uuid}"
+newBranch="raise-ivy-projects-version-${uuid}"
 
 
 commitMessage="Raise ivy projects to latest version"
