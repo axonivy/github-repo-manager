@@ -9,7 +9,7 @@ public class GitHubRepos {
     return REPOS;
   }
 
-  public static final List<String> REPOS_TO_BRANCH = new ArrayList<>(List.of("core"));
+  public static final List<String> REPOS_TO_BRANCH = new ArrayList<>(List.of("core", "vscode-designer"));
 
   public static final List<String> REPOS_TO_TAG = new ArrayList<>(List.of(
       "p2-targetplatform",
@@ -29,7 +29,6 @@ public class GitHubRepos {
       "case-map-editor",
       "thirdparty-libs",
       "project-build-examples",
-      "vscode-designer",
       "runtimelog-view",
       "cms-editor",
       "dataclass-editor",
