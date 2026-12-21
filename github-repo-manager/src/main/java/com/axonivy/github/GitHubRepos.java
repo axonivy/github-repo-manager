@@ -29,7 +29,6 @@ public class GitHubRepos {
       "case-map-editor",
       "thirdparty-libs",
       "project-build-examples",
-      "runtimelog-view",
       "cms-editor",
       "dataclass-editor",
       "variable-editor",

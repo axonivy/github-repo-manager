@@ -9,6 +9,6 @@ class TestGitHubRepoTagger {
   @Test
   void run() throws IOException {
     var repo = GitHubProvider.get().getRepository("axonivy/github-repo-manager");
-    new GitHubRepoTagger.Tagger(repo, true, "master", "v9.4.5").run();
+    new GitHubRepoTagger.Tagger(repo, true, "main", "v9.4.5").run();
   }
 }

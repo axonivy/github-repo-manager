@@ -10,7 +10,7 @@ shopt -s globstar
 #   e.g.: bla/**/File.txt
 # 
 # Param 3: Source Branch (required)
-#   e.g.: master or release/8.0
+#   e.g.: main or release/8.0
 #
 # Param 4: Target Branch (required)
 #   e.g.: searchReplace

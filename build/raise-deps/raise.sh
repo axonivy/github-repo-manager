@@ -6,7 +6,7 @@ set -e
 #   e.g.: 9.2.0-SNAPSHOT
 # 
 # Param 2: Source Branch (required)
-#   e.g.: master or release/8.0
+#   e.g.: main or release/8.0
 #
 # Param 3: Token File for auth of gh cli (required)
 #   e.g.: ~/.gh-token-file
