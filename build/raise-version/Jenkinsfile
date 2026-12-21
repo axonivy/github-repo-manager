@@ -17,7 +17,7 @@ pipeline {
   parameters {
     booleanParam name: 'dryRun', defaultValue: true, description: 'whether the build should push the changes or not'
     string(name: 'newVersion', defaultValue: '20.0.0-SNAPSHOT', description: 'The new ivy version with -SNAPSHOT e.g. 9.1.0-SNAPSHOT')
-    string(name: 'branch', defaultValue: 'master', description: 'The branch to apply this change on e.g. master, release/11.1, release/10.0')
+    string(name: 'branch', defaultValue: 'main', description: 'The branch to apply this change on e.g. main, release/11.1, release/10.0')
     string(name: 'excludedRepos', defaultValue: '', description: 'Optional comma-separated repository names to skip, e.g. core,doc')
   }
 
@@ -27,7 +27,7 @@ pipeline {
         script {
           currentBuild.description = "version: ${params.newVersion} branch: ${params.branch} dryRun: ${params.dryRun}"
           if (!params.dryRun) {
-            build job: 'github-repo-manager_new-jira-version/master', parameters: [string(name: 'newJiraVersion', value: "${params.newVersion}")]
+            build job: 'github-repo-manager_new-jira-version/main', parameters: [string(name: 'newJiraVersion', value: "${params.newVersion}")]
           }
           sh "git config --global user.name 'ivy-team'"
           sh "git config --global user.email 'info@ivyteam.ch'"

@@ -13,7 +13,7 @@ pipeline {
   parameters {
     string name: 'version', defaultValue: "8.0.33", description: 'Current version to read JIRA issues for e.g., 8.0.33'
     string name: 'tag', defaultValue: "8.0.32", description: 'From which version (tag) the logs are scanned for issues e.g., 8.0.32'
-    string name: 'branch', defaultValue: "", description: 'On which branch to scan. e.g master. If not defined, the release branch of the given version is used.'
+    string name: 'branch', defaultValue: "", description: 'On which branch to scan. e.g main. If not defined, the release branch of the given version is used.'
   }
 
   triggers {

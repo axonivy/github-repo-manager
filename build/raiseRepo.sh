@@ -13,7 +13,7 @@ if [ -z "$autoMerge" ]; then
   autoMerge=0
 fi
 if [ -z "$sourceBranch" ]; then
-  sourceBranch="master"
+  sourceBranch="main"
 fi
 if [ -z "$newBranch" ]; then
   uuid=$(date +%s%N)

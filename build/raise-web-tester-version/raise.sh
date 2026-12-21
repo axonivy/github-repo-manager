@@ -6,7 +6,7 @@ set -e
 #   e.g.: 9.2.0
 # 
 # Param 2: Source Branch (required)
-#   e.g.: master or release/8.0
+#   e.g.: main or release/8.0
 #
 
 if [ $# -eq 0 ]; then

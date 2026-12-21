@@ -14,7 +14,7 @@ pipeline {
     booleanParam name: 'dryRun', defaultValue: true, description: 'whether the build should push the changes or not. HINT: Could be easier to run this localy with the build/replace/replace.sh script directly'
     string(name: 'sedRegexp', defaultValue: '', description: '[REQUIRED] The sed replacement: s#search#replace#g')
     string(name: 'fileSelector', defaultValue: '', description: '[REQUIRED] Bash file selector e.g. folder/**/File.*')
-    string(name: 'sourceBranch', defaultValue: '', description: '[REQUIRED] The branch to apply this change on e.g. master, release/11.1, release/10.0')
+    string(name: 'sourceBranch', defaultValue: '', description: '[REQUIRED] The branch to apply this change on e.g. main, release/11.1, release/10.0')
     string(name: 'newBranch', defaultValue: '', description: '[REQUIRED] The name of the new branch, which gets pushed if it is not a dry run')
     string(name: 'commitMessage', defaultValue: '', description: '[REQUIRED] The commit message')
   }
