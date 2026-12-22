@@ -16,6 +16,7 @@ fi
 declare -a excludedRepos=(
   "scrum-management.git"
   "service.axonivy.com.git"
+  "performance-tests.git"
 )
 
 # do not convert these projects:
